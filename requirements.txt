@@ -1,0 +1,5 @@
+numpy
+matplotlib
+# CPU build of PyTorch; install with:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch
